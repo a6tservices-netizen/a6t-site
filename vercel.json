@@ -1,7 +1,51 @@
 {
+  "cleanUrls": false,
+  "trailingSlash": false,
   "redirects": [
-    { "source": "/contact", "destination": "/contact.html", "permanent": true },
-    { "source": "/Prestations", "destination": "/index.html#services", "permanent": true },
-    { "source": "/prestations", "destination": "/index.html#services", "permanent": true }
+    {
+      "source": "/debouchage-canalisation.html",
+      "destination": "/debouchage.html",
+      "permanent": true
+    },
+    {
+      "source": "/curage-haute-pression.html",
+      "destination": "/hydrocurage.html",
+      "permanent": true
+    },
+    {
+      "source": "/pompage-vidange.html",
+      "destination": "/vidange-pompage.html",
+      "permanent": true
+    },
+    {
+      "source": "/syndics-copropietes.html",
+      "destination": "/pour-qui.html",
+      "permanent": true
+    },
+    {
+      "source": "/zone-intervention.html",
+      "destination": "/zones.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/Prestations",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/prestations",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/a6t-site/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
   ]
 }
