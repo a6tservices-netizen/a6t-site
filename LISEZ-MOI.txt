@@ -1,0 +1,24 @@
+A6T ASSAINISSEMENT - SITE www.a6t-assainissement.fr
+Version en ligne au 01/12/2026
+
+EN LIGNE
+- Hébergement : Vercel, projet « a6t-site » (compte a6tidf-5724).
+- Code : GitHub, dépôt a6tservices-netizen/a6t-site, branche main.
+  Toute modification envoyée sur main est mise en ligne automatiquement (environ 1 minute).
+- Domaine : a6t-assainissement.fr, géré chez IONOS (DNS).
+
+CE QUE CONTIENT CE DOSSIER
+- Les pages du site (index.html, services, villes, guides, conseils, avis, contact, pages légales).
+- assets/ : styles, script, photos, logo.
+- vercel.json : redirections des anciennes adresses vers les nouvelles pages.
+- sitemap.xml et robots.txt : pour Google (Search Console, compte a6t.services@gmail.com).
+
+LIENS IMPORTANTS
+- Formulaire de demande d'intervention : https://demande.a6t-assainissement.fr
+  (c'est l'appli InterventionPro ; les demandes arrivent dans le Bureau, en cartes sur l'accueil).
+- Fiche Google : « A6T DÉBOUCHAGE », gérée par a6t.services@gmail.com.
+
+RESTE À FAIRE
+- Mentions légales : compléter forme juridique, capital, SIREN, RCS, directeur de la publication.
+- Remplacer les photos d'illustration par de vraies photos A6T.
+- À partir du 07/12/2026 : passer a6t.services@gmail.com en propriétaire principal de la fiche Google.
