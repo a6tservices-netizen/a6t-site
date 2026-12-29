@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/donner-mon-avis",
+      "destination": "/donner-mon-avis.html",
+      "permanent": true
+    },
+    {
       "source": "/debouchage-canalisation.html",
       "destination": "/debouchage.html",
       "permanent": true
